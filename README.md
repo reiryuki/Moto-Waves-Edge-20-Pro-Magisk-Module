@@ -28,9 +28,9 @@ Equalizer global type sound effect ported from Motorola Edge 20 Pro (pstar) and 
 
 ## Download Links and Changelog
 
-v1.8 Original UI https://github.com/reiryuki/Moto-Waves-Edge-20-Pro-Magisk-Module
+v1.8 Original UI https://move2link.co/349cb08
 
-v1.8 New UI https://github.com/reiryuki/Moto-Waves-Edge-20-Pro-Magisk-Module
+v1.8 New UI https://move2link.co/fbf57a1
 
 - Fix sepolicy denials in Android 17
 - New UI variant: Update MotoWavesV2.apk
