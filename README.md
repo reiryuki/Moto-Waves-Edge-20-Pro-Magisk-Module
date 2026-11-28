@@ -28,6 +28,20 @@ Equalizer global type sound effect ported from Motorola Edge 20 Pro (pstar) and 
 
 ## Download Links and Changelog
 
+v1.8 Original UI https://github.com/reiryuki/Moto-Waves-Edge-20-Pro-Magisk-Module
+
+v1.8 New UI https://github.com/reiryuki/Moto-Waves-Edge-20-Pro-Magisk-Module
+
+- Fix sepolicy denials in Android 17
+- New UI variant: Update MotoWavesV2.apk
+  - Improve detections in auto mode
+  - Audio hardware output detection
+  - Each profile has their separate manual geq/peq save 
+  - Fix Boost dialogue clarity
+  - Bluetooth A2DP options
+  - UI refactoring
+  - Support haptic feedback
+
 v1.7 Original UI https://move2link.co/02a8739
 
 v1.7 New UI https://move2link.co/2a90aaa
@@ -78,16 +92,6 @@ v0.9
 - Allow installation in Android Emulator
 - Fix architecture detection
 
-v0.8
-- supportsAudioTuningForUsbHeadset=true
-- launchMode="2" to fix not working togglers
-- persistent="true" for quick settings tile responsiveness
-- Improve \*audio\*effects\*xml patch detection
-- Fix conflict with modules_update while installing via recovery if Magisk installed
-- Fix architecture detection
-- Fix MagiskHide & SUList
-- Fix sepolicy denials
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -121,6 +125,7 @@ https://t.me/ryukinotes/97
 - Doesn't work in some Android 14 (SDK 34) initial release (UP1A) nor QPR2 (AP1A) ROMs
 - Doesn't work in some Android 15 (SDK 35) ROMs
 - Looks like blobs not compatible with some Android 11 (SDK 30) ROMs
+- Maxx Sense conflicted with headphone noise cancellation
 
 ## Credits and Contributors
 - @HuskyDG
