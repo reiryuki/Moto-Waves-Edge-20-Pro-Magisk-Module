@@ -34,6 +34,7 @@ v1.8 New UI https://move2link.co/fbf57a1
 
 - Fix sepolicy denials in Android 17
 - New UI variant: Update MotoWavesV2.apk
+  - Follows audio route change via Android system media player app
   - Improve detections in auto mode
   - Audio hardware output detection
   - Each profile has their separate manual geq/peq save 
